@@ -1,13 +1,11 @@
 Welcome to the HTML-and-CSS-Notes wiki!
 # Content
-## [HTML][html-section]
-## [css-section][CSS]
+## [HTML](#HTML)
+## [CSS](#CSS)
+
+
+#HTML
 
 
 
-[html-section]:HTML
-
-
-
-
-[css-section]:CSS
+#CSS
