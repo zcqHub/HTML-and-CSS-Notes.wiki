@@ -18,6 +18,8 @@ Welcome to the HTML-and-CSS-Notes wiki!
 advanced materials
 
 #Useful Links
-[Wikipedia HTML](https://en.wikipedia.org/wiki/HTML)
-[Wikipedia HTML](https://en.wikipedia.org/wiki/HTML)
-[Wikipedia HTML](https://en.wikipedia.org/wiki/HTML)
++ [Wikipedia HTML](https://en.wikipedia.org/wiki/HTML)
++ [Wikipedia CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)
++ [W3C](http://www.w3.org/)
+
+
